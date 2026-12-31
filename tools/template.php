@@ -166,6 +166,11 @@ end_page();
 page('wine vows');
 paragraphs($c['promise']['vows']);
 end_page();
+page('night mango-tree'); ?>
+    <p><?= e($c['promise']['mango_tree']['before']) ?></p>
+    <p class="vow"><?= e($c['promise']['mango_tree']['vow']) ?></p>
+    <?php paragraphs($c['promise']['mango_tree']['after']);
+end_page();
 
 foreach ($c['last']['pages'] as $i => $lines):
     page('paper letter', $i === 0 ? 'One last thing' : '');
