@@ -1,0 +1,4 @@
+# This repository is PUBLIC. private/ holds the readable words and the song: never commit it.
+# The encrypted copies (letter.js and song-*.js) are what goes online.
+/private/*
+!/private/.htaccess
